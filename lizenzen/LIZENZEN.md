@@ -6,6 +6,7 @@ Alles hier darf in einem verkauften Spiel stecken. Stand: 24.12.2026, Version 0.
 |---|---|---|---|---|
 | 7 Helden und alle 37 Gegnerbilder | eigene Entwürfe, gemalt mit ChatGPT (OpenAI) | gehört uns laut Nutzungsbedingungen | vorschau/chatgpt | bei Steam als KI-Inhalt angeben |
 | Kampfeffekte, 241 Bilder für Items, Relikte, Edelsteine und Zeichen | selbst gezeichnet mit eigenem Malkasten (Skill spiel-grafik), von einer KI programmiert | eigen | .claude/skills/spiel-grafik | bei Steam als KI-Inhalt angeben |
+| Seil, Knoten und Karabiner (Menü, Karte, Absturz) | selbst gebaut mit Blender (tools/blender), von einer KI programmiert | eigen | tools/blender | bei Steam als KI-Inhalt angeben |
 | 23 Zeichen auf Knöpfen | game-icons.net: Lorc, Delapouite, Skoll, sbed, DarkZaitzev, Carl Olsen, Lucas, Zeromancer, Caro Asercion, priorblue, Faithtoken | CC BY 3.0 | game-icons.net | Namensnennung, Hinweis auf Änderung |
 | Partikel | Kenney | CC0 | kenney.nl | keine |
 | 20 Geräusche | Kenney | CC0 | kenney.nl | keine |
